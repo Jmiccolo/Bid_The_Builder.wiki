@@ -11,4 +11,4 @@
 - Lookup relationships cause there to be a field level security issue that is weird. 
 
 ## UI
-- Nothing yet. 
+- List Views on related lists were just out of the time limit I had to implement. Implemented so far on warehouse orders.  
